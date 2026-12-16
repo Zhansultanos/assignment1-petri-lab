@@ -5,7 +5,7 @@
 1) What the program does
    This is a program that simulates microbes living in petri dish. Microbes eat food and burn energy with metabolism, they die if they dont have energy and can make daughter microbes when they have more than 80. Petri dish stores those microbes and has configurable amount of microbes and works using ticks. With tick microbes lose energy/die/make new microbes and you can remove their corpses so you free space.
 2) How to compile 
-use these if you dont have IntelliJ 
+use these if you dont have IntelliJ (use java version17+)
 
 ```
 javac -d out src/*.java
@@ -13,7 +13,7 @@ java -cp out Main
 java -cp out PetriTests
 ```
    
-4) Screenshots
+3) Screenshots
 <img width="803" height="781" alt="main1" src="https://github.com/user-attachments/assets/716a72d5-af54-4bae-9088-9e598ce93e0f" />
 <img width="837" height="838" alt="main2" src="https://github.com/user-attachments/assets/7642ec41-9bc5-4006-9b88-3f1decfa6399" />
 <img width="856" height="520" alt="main3" src="https://github.com/user-attachments/assets/cd3bb6ad-acf2-4a2a-afe5-829201b9c865" />
